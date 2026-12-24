@@ -1,0 +1,62 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /Resources << /Font << /F1 3 0 R >> >> /MediaBox [0 0 612 792] /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 2502 >>
+stream
+BT /F1 23 Tf 44 752 Td (Sk Nayaz Ahmed) Tj ET
+BT /F1 10 Tf 44 725 Td (https://github.com/sk-nayaz   |   https://www.linkedin.com/in/sk-nayaz03/) Tj ET
+BT /F1 14 Tf 44 705 Td (Education) Tj ET
+BT /F1 10 Tf 44 687 Td (B.Tech in Information Technology | 2024-2028 | CGPA 9.3 / 10) Tj ET
+BT /F1 10 Tf 44 673 Td (VNR Vignana Jyothi Institute of Engineering & Technology) Tj ET
+BT /F1 10 Tf 44 659 Td (Class 10: 590/600 | Class 12: 96.4% | TG EAMCET: Rank 6,510 | Science Olympiad: Gold medal,) Tj ET
+BT /F1 10 Tf 44 645 Td (Class 10) Tj ET
+BT /F1 14 Tf 44 625 Td (Projects) Tj ET
+BT /F1 11 Tf 44 607 Td (Real-Time MERN Chat | Dec 2026) Tj ET
+BT /F1 10 Tf 44 592 Td (A messaging app with live presence and media sharing. I used Socket.io for message delivery) Tj ET
+BT /F1 10 Tf 44 578 Td (and indexed MongoDB collections for retrieving chat history.) Tj ET
+BT /F1 11 Tf 44 560 Td (PitchForge AI | Sep 2026) Tj ET
+BT /F1 10 Tf 44 545 Td (A pitch deck generator that asks follow-up questions before turning an idea into a) Tj ET
+BT /F1 10 Tf 44 531 Td (structured deck. I integrated the Gemini API and pay-per-request access through Algorand) Tj ET
+BT /F1 10 Tf 44 517 Td (x402.) Tj ET
+BT /F1 11 Tf 44 499 Td (CampusGig | Feb 2026) Tj ET
+BT /F1 10 Tf 44 484 Td (A marketplace where VNRVJIET students can post and claim campus gigs. I led a four-person) Tj ET
+BT /F1 10 Tf 44 470 Td (team building the app for mobile and web. We placed in the top five at ACM Webathon 4.0.) Tj ET
+BT /F1 14 Tf 44 446 Td (Experience) Tj ET
+BT /F1 11 Tf 44 428 Td (Coding Team Volunteer | ACM VNRVJIET) Tj ET
+BT /F1 11 Tf 44 413 Td (Innovation Intern | VJStartups | Feb 2026) Tj ET
+BT /F1 10 Tf 44 398 Td (Built React Native screens and integrated REST APIs for FinIQ.) Tj ET
+BT /F1 14 Tf 44 378 Td (Skills) Tj ET
+BT /F1 10 Tf 44 360 Td (Languages: Java, C++, Python, JavaScript, SQL) Tj ET
+BT /F1 10 Tf 44 346 Td (Web & mobile: React, React Native, Expo, HTML, CSS, Node.js, Express, Socket.io) Tj ET
+BT /F1 10 Tf 44 332 Td (Data & tools: MongoDB, PostgreSQL, MySQL, Supabase, Git, AWS, Microsoft Fabric, Power BI) Tj ET
+BT /F1 10 Tf 44 318 Td (Foundations: Data structures, algorithms, complexity analysis, object-oriented design) Tj ET
+BT /F1 14 Tf 44 298 Td (Coding profiles) Tj ET
+BT /F1 10 Tf 44 280 Td (LeetCode | https://leetcode.com/u/sknayaz/) Tj ET
+BT /F1 10 Tf 44 266 Td (CodeChef | https://www.codechef.com/users/nayazahmed) Tj ET
+BT /F1 10 Tf 44 252 Td (Codeforces | https://codeforces.com/profile/sknayaz55) Tj ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000185 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2864
+%%EOF
