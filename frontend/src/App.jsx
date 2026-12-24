@@ -38,7 +38,7 @@ function Header() {
   return (
     <header className="topbar" onKeyDown={closeOnEscape}>
       <div className="header-inner">
-        <Link className="brand" to="/" aria-label="SNA home">SNA</Link>
+        <Link className="brand" to="/" aria-label="SNA home">NZ</Link>
         <button className="menu-toggle button" type="button" ref={toggle}
           aria-expanded={open} aria-controls="site-nav"
           aria-label={open ? 'Close menu' : 'Open menu'} onClick={() => setOpen(value => !value)}>
