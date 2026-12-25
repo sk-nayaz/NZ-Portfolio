@@ -24,7 +24,8 @@ export const portfolio = {
       name: 'Real-Time MERN Chat App',
       date: 'Dec 2026',
       featured: true,
-      description: 'A one-to-one chat app built with React, Node.js, Express 5, MongoDB Atlas, and Socket.io. It supports cookie-based JWT sessions, live online presence, Cloudinary image sharing, and 32 switchable themes. The frontend and API run as one service on Render.',
+      summary: 'A one-to-one chat app built with React, Node.js, Express 5, MongoDB Atlas, and Socket.io.',
+      description: 'It supports cookie-based JWT sessions, live online presence, Cloudinary image sharing, and 32 switchable themes. The frontend and API run as one service on Render.',
       stack: ['React', 'Node.js', 'Express 5', 'MongoDB Atlas', 'Socket.io', 'Cloudinary'],
       url: 'https://github.com/sk-nayaz/MERN-CHAT-APPLICATION',
       sourceNote: 'GitHub currently returns a 404 to public visitors.',
@@ -36,20 +37,31 @@ export const portfolio = {
     },
     {
       name: 'FinIQ', date: 'Feb 2026',
-      description: 'At VJStartups, I built responsive React Native screens and integrated REST APIs in a three-person team. We tested the product with 30+ target users and used their feedback to improve usability.',
+      summary: 'At VJStartups, I built responsive React Native screens and integrated REST APIs in a three-person team.',
+      description: 'We tested the product with 30+ target users and used their feedback to improve usability.',
       stack: ['React Native', 'REST APIs']
     },
     {
       name: 'PitchForge AI', date: 'Sep 2026',
-      description: 'A pitch deck generator that asks follow-up questions before turning an idea into a structured deck. I integrated the Gemini API and pay-per-request access through Algorand x402.',
+      summary: 'A pitch deck generator that asks follow-up questions before turning an idea into a structured deck.',
+      description: 'I integrated the Gemini API and pay-per-request access through Algorand x402.',
       stack: ['React', 'Node.js', 'Gemini API', 'Algorand'],
       url: 'https://github.com/sk-nayaz/PitchForgeAI-using-blockchain'
     },
     {
       name: 'CampusGig', date: 'Feb 2026',
-      description: 'A marketplace where VNRVJIET students can post and claim campus gigs. I led a four-person team building the app for mobile and web. We placed in the top five at ACM Webathon 4.0.',
+      summary: 'A marketplace where VNRVJIET students can post and claim campus gigs.',
+      description: 'I led a four-person team building the app for mobile and web. We placed in the top five at ACM Webathon 4.0.',
       stack: ['React Native', 'Expo', 'Supabase'],
       url: 'https://github.com/sk-nayaz/Campus-gig-app'
+    },
+    {
+      name: 'Jharkhand Tourism', date: 'SIH 2025',
+      summary: 'A hackathon prototype for exploring eco-tourism and cultural destinations in Jharkhand.',
+      description: 'I helped build the React prototype for the college internal round. It includes map navigation, itinerary planning, and visitor feedback.',
+      stack: ['React'],
+      url: 'https://github.com/sk-nayaz/SIH2025-Prototype',
+      demo: 'https://sih-2025-prototype-sand.vercel.app'
     }
   ],
   learning: ['LangChain', 'RAG', 'AI Agents', 'LLMs'],
@@ -72,10 +84,14 @@ export const portfolio = {
   ],
   experience: [
     ['Innovation Intern', 'VJStartups · Feb 2026', 'Built React Native screens and integrated REST APIs for FinIQ.'],
-    ['Coding Team Volunteer', 'ACM VNRVJIET', '']
+    [
+      'Coding Team Volunteer',
+      'ACM VNRVJIET · Aug 2026–present',
+      'I wrote and tested problems for Winter Coding Contest 6.0, which drew more than 2,000 students from across India. I also wrote and tested problems for Teserract. At Synapse, I gave first-year students a talk on data structures, algorithms, and competitive programming. Through this work, I developed my team management and public speaking skills.'
+    ]
   ],
   results: [['Class 12', '96.4%'], ['Class 10', '590/600']],
-  achievements: [['Science Olympiad', 'Gold medal, Class 10'], ['AP EAMCET', '14k rank'], ['TG EAMCET', '6k rank'], ['Replicon', 'Runner-up · ACM VNRVJIET']],
+  achievements: [['Science Olympiad', 'Gold medal, Class 10'], ['AP EAMCET', '14k rank'], ['TG EAMCET', '6k rank']],
   competitions: [
     ['Webathon 4.0', 'Top 5 · ACM VNRVJIET', 'Built CampusGig, a web and mobile marketplace for small campus tasks, with a four-person team.'],
     ['Replicon', 'Runner-up · ACM VNRVJIET', 'Worked in a pair to recreate a given web design using HTML and CSS.'],
@@ -87,7 +103,7 @@ export const portfolio = {
   certifications: [
     ['Claude 101', 'Anthropic · Aug 2026'],
     ['Deloitte Data Analytics Job Simulation', 'Forage · Mar 2026'],
-    ['Programming in Java', 'NPTEL · Nov 2025'],
+    ['Programming in Java', 'NPTEL · IIT Kharagpur · 87% · Nov 2025'],
     ['Responsive Web Design', 'freeCodeCamp · Oct 2025'],
     ['Introduction to Internet of Things', 'NPTEL · IIT Kharagpur · 95%, top 2%']
   ]

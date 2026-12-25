@@ -50,7 +50,6 @@ function Header() {
           ) : (
             <Link key={to} to={to} onClick={() => setOpen(false)}>{label}</Link>
           ))}
-          <a className="button nav-resume" href={p.resume} download>Resume (PDF)</a>
           <button className="button theme-toggle" type="button" aria-pressed={dark} onClick={() => setDark(value => !value)}>
             <span className="theme-indicator" aria-hidden="true" /> Dark mode
           </button>
@@ -179,13 +178,16 @@ function PortfolioPage() {
         <Section id="projects" title="Projects">
           {p.projects.map(project => (
             <Disclosure key={project.name} title={project.name} subtitle={project.date + ' · ' + project.stack.join(' · ')}>
+              <p>{project.summary}</p>
+              {project.url && (
+                <div className="project-links">
+                  <a href={project.url} aria-label={'GitHub repository for ' + project.name}>GitHub ↗</a>
+                  {project.demo && <a href={project.demo} aria-label={'Live demo of ' + project.name}>Live demo ↗</a>}
+                </div>
+              )}
+              {project.sourceNote && <small className="source-note">{project.sourceNote}</small>}
               <p>{project.description}</p>
               {project.engineering && <ul>{project.engineering.map(note => <li key={note}>{note}</li>)}</ul>}
-              {project.url && (
-                <p><a href={project.url} aria-label={'GitHub repository for ' + project.name}>GitHub ↗</a>
-                  {project.sourceNote && <small className="source-note">{project.sourceNote}</small>}
-                </p>
-              )}
             </Disclosure>
           ))}
         </Section>
