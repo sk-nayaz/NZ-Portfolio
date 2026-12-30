@@ -91,5 +91,3 @@ Use the portfolio folder as the project root. `vercel.json` builds the Vite app 
 Connect a hosted MongoDB database before publishing the working contact form. The [MongoDB Atlas integration on Vercel](https://vercel.com/marketplace/mongodbatlas/atlas) offers a Free cluster and sets the server-side `MONGODB_URI` for connected projects. Set `MONGODB_DATABASE` to `portfolio` in the project’s environment settings if the generated URI has no database name. Leave the Gmail and iCloud settings blank for MongoDB-only submissions. Keep your local `.env` file out of the deployment.
 
 After deploying, open `/`, `/quotes`, and `/api/health` on the Vercel URL. Send a test message and look for it in the hosted database's `contactMessages` collection.
-
-The layout is inspired by [Anshuman Pati's portfolio](https://anshumanpati.vercel.app/) and its [public repository](https://github.com/anshu2k24/Anshuman-Pati-portfolio). The sample photos were generated for this portfolio.

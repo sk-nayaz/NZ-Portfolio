@@ -1,17 +1,17 @@
 // Update the text and links here when your resume changes.
 export const portfolio = {
   name: 'Sk Nayaz Ahmed',
-  intro: 'I’m an engineering student in Hyderabad building MERN and React Native apps while working on GenAI workflows with LangChain and RAG.',
+  intro: 'I’m an engineering student in Hyderabad building MERN and React Native apps while working on GenAI workflows with LangChain.',
   availability: 'Open to internships in software development and AI engineering.',
   location: 'Hyderabad, India',
   aboutHeading: 'Ideas into working apps',
   about: [
     "I'm Nayaz, an Information Technology student at VNR VJIET, Hyderabad. I like knowing how every part of an app works, from the screen you tap to the data behind it.",
     'Building a real-time chat app gave me a strong grip on MERN. At VJStartups, I built React Native screens and integrated REST APIs for FinIQ. I also led the four-person CampusGig team to a top-five finish at ACM Webathon 4.0.',
-    "I enjoy competitive programming, and I'm now learning LangChain, RAG, AI agents and LLMs."
+    "I enjoy competitive programming, and I'm now learning LangChain, AI agents and LLMs."
   ],
-  heroPhoto: { src: '/images/hero.jpg', alt: 'Sample photo of a laptop and notebook in a study space', caption: 'Sample photo' },
-  aboutPhoto: { src: '/images/about.jpg', alt: 'Sample photo of a library study space', caption: 'Sample photo' },
+  heroPhoto: { src: '/images/hero.jpg', alt: 'Audience watching a presentation in an auditorium' },
+  aboutPhoto: { src: '/images/about.jpg', alt: 'Nayaz holding a microphone at a college event' },
   degree: 'B.Tech in Information Technology',
   college: 'VNR Vignana Jyothi Institute of Engineering & Technology',
   years: '2024–2028',
@@ -64,7 +64,7 @@ export const portfolio = {
       demo: 'https://sih-2025-prototype-sand.vercel.app'
     }
   ],
-  learning: ['LangChain', 'RAG', 'AI Agents', 'LLMs'],
+  learning: ['LangChain', 'AI Agents', 'LLMs'],
   // Add each favorite as { text: '...', author: '...' }.
   quotes: [
     { text: 'The unexamined life is not worth living.', author: 'Socrates' },
@@ -91,7 +91,7 @@ export const portfolio = {
     ]
   ],
   results: [['Class 12', '96.4%'], ['Class 10', '590/600']],
-  achievements: [['Science Olympiad', 'Gold medal, Class 10'], ['AP EAMCET', '14k rank'], ['TG EAMCET', '6k rank']],
+  achievements: [['AP EAMCET', '14k rank'], ['TG EAMCET', '6k rank']],
   competitions: [
     ['Webathon 4.0', 'Top 5 · ACM VNRVJIET', 'Built CampusGig, a web and mobile marketplace for small campus tasks, with a four-person team.'],
     ['Replicon', 'Runner-up · ACM VNRVJIET', 'Worked in a pair to recreate a given web design using HTML and CSS.'],
